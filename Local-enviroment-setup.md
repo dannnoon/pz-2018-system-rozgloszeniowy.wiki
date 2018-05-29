@@ -19,13 +19,13 @@
 2. @Component - adnotacja klasy, coś jak Bean lub ManagedBean ale lepsze, pozwala na wstrzyknięcie do innego Componentu.
 3. @Autowired - adnotacja pola w klasie lub kontruktora preferowany zapis:
 
-class MojaSuperKlasa {
-  private final SuperBean superBean;
+`class MojaSuperKlasa {`
+  `private final SuperBean superBean;`
 
-  MojaSuperKlasa(SuperBean superBean) {
-    this.superBean = superBean;
-  }
-}
+  `MojaSuperKlasa(SuperBean superBean) {`
+    `this.superBean = superBean;`
+  `}`
+`}`
 
 4. repostiories - coś jak DAO/Service, wszystkie dziedziczą po CrudRepository co daje bazową funkcjonalność CRUD na danej Entity. 
 Bonusowa wiedza: Spring magic, repository to interfejs i definiowanie w nich metod zgodnych ze spring-data daje implementacje takim metodą (Intellij podpowiada) przykład to Role findBy${nazwaPolaZEntity}(String name);
