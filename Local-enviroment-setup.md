@@ -14,3 +14,23 @@
 6. na mysql serwerze albo masz albo robisz usera - login: "root", hasło: "root" (jesli wolisz inaczej edytuj application.properties)
 7. Uruchom aplikacje z poziomu Intellij lub mavena, jeśli nie masz wybranego nic w prawym górnym rogu to albo przejdź do klasy BroadcastApplication i kliknij zieloną strzałkę przy nazwie klasy albo kombinuj samemu.
 
+# Ważne informacje
+1. Wszystko związane z spring data znajdziesz tu https://docs.spring.io/spring-data/commons/docs/current/reference/html/
+2. @Component - adnotacja klasy, coś jak Bean lub ManagedBean ale lepsze, pozwala na wstrzyknięcie do innego Componentu.
+3. @Autowired - adnotacja pola w klasie lub kontruktora preferowany zapis:
+
+class MojaSuperKlasa {
+  private final SuperBean superBean;
+
+  MojaSuperKlasa(SuperBean superBean) {
+    this.superBean = superBean;
+  }
+}
+
+4. repostiories - coś jak DAO/Service, wszystkie dziedziczą po CrudRepository co daje bazową funkcjonalność CRUD na danej Entity. 
+Bonusowa wiedza: Spring magic, repository to interfejs i definiowanie w nich metod zgodnych ze spring-data daje implementacje takim metodą (Intellij podpowiada) przykład to Role findBy${nazwaPolaZEntity}(String name);
+Ta magia ma bardzo dużo metod więc proszę szukać.
+5. DTOs - Projections z dokumentacji spring-data, klasy pozbawione prezystencji (nie łączą sie z bazą co chwile). Używamy do przesyłania na front. 
+6. Ważny cykl - Request -> Controller -> przerobienie danych przez serwis -> przpakowanie danych na DTO -> return danych -> Response.
+7. Lombok - fajna rzecz do klas typu DTO dodaje się tylko pola do klasy i oznacza ją przez adnotację @Value z lombok i nie trzeba robić koństruktorów i setterów i getterów i takie tam.
+8. Popbieranie DTOs prosto z repozytorium - https://docs.spring.io/spring-data/commons/docs/current/reference/html/#projection.dynamic i sekcja wyżej.
