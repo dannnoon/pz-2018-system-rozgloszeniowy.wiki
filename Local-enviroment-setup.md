@@ -22,6 +22,7 @@
         class MojaSuperKlasa 
             private final SuperBean superBean;
 
+            @Autowired
             MojaSuperKlasa(SuperBean superBean) {
                 this.superBean = superBean;
             }
