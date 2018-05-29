@@ -20,11 +20,11 @@
 3. @Autowired - adnotacja pola w klasie lub kontruktora preferowany zapis:
 
     class MojaSuperKlasa 
-    private final SuperBean superBean;
+        private final SuperBean superBean;
 
-    MojaSuperKlasa(SuperBean superBean) {
-    this.superBean = superBean;
-    }
+        MojaSuperKlasa(SuperBean superBean) {
+            this.superBean = superBean;
+        }
     }
 
 4. repostiories - coś jak DAO/Service, wszystkie dziedziczą po CrudRepository co daje bazową funkcjonalność CRUD na danej Entity. 
