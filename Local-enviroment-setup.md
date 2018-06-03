@@ -15,7 +15,7 @@
 7. Uruchom aplikacje z poziomu Intellij lub mavena, jeśli nie masz wybranego nic w prawym górnym rogu to albo przejdź do klasy BroadcastApplication i kliknij zieloną strzałkę przy nazwie klasy albo kombinuj samemu.
 
 # Ważne informacje
-1. Wszystko związane z spring data znajdziesz tu https://docs.spring.io/spring-data/commons/docs/current/reference/html/
+1. Wszystko związane z spring data znajdziesz tu https://docs.spring.io/spring-data/commons/docs/2.0.0.RELEASE/reference/html/
 2. @Component - adnotacja klasy, coś jak Bean lub ManagedBean ale lepsze, pozwala na wstrzyknięcie do innego Componentu.
 3. @Autowired - adnotacja pola w klasie lub kontruktora preferowany zapis:
 
