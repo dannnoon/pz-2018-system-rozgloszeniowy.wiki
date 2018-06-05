@@ -8,3 +8,6 @@
 * Aby uruchomić build wpisujemy `npm run watch`, teraz przy każdym zapisaniu pliku frontend się przebuduje.
 
 Po uruchomieniu `npm run watch` frontend builduje się i zapisuje w resources/static/js oraz w target/classes/static/js. 
+
+# Jeśli się pluje błedami
+* Usunąć wszystkie katalogi node_modules oraz wszystkie pliki package-lock.json (katalog główny oraz src/main/js).
